@@ -1,18 +1,23 @@
 name: bot
 on:
   schedule:
-    - cron: "17 */6 * * *"
-  workflow_dispatch:
+    - cron: "17 */6 * * *"   # cada 6 horas
+  workflow_dispatch:          # botón para correrlo a mano
 permissions:
   contents: write
+concurrency: bot             # nunca dos corridas a la vez
 jobs:
   correr:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - run: python3 backtest.py
-      - run: python3 bot.py
-      - run: |
+      - run: python3 bot.py          # simulación
+      - run: python3 bot.py          # tu cuenta de Manifold
+        env:
+          MANIFOLD_API_KEY: ${{ secrets.MANIFOLD_API_KEY }}
+      - if: always()
+        run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
           git add *.json *.md
