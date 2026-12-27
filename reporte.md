@@ -1,15 +1,15 @@
 # Reporte del bot (plata ficticia)
 
-Actualizado: 27/12/2026 08:07 (hora de Lima)
+Actualizado: 27/12/2026 08:36 (hora de Lima)
 
-- Capital: **980.19** (empezó con 1000)
+- Capital: **979.94** (empezó con 1000)
 - Cerradas: 0, ganadas: 0
 - Ganancia o pérdida: +0.00
 
 ## Abiertas
 - SÍ · puso 23.45, vale 21.42 · Will AI wipe out humanity by 2030? [resolves N/A in 2027]
-- SÍ · puso 18.15, vale 13.17 · Will the United States conduct a military strike against Cuba in 2026?
-- SÍ · puso 13.55, vale 8.79 · Will a FOURTH Millennium Prize problem be solved by the end of 2026?
+- SÍ · puso 18.15, vale 12.63 · Will the United States conduct a military strike against Cuba in 2026?
+- SÍ · puso 13.55, vale 9.09 · Will a FOURTH Millennium Prize problem be solved by the end of 2026?
 - SÍ · puso 11.89, vale 10.96 · Will we conclude Tesla launched level 4 robotaxis in summer 2025?
 - NO · puso 25.81, vale 26.26 · Will the US and Iran be at war on January 1st, 2027?
 - NO · puso 21.56, vale 23.55 · US Average Gas Price Is $3.333 or less on any day in November or December 2026?
