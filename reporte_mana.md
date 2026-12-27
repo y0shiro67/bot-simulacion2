@@ -1,8 +1,8 @@
 # Reporte del bot (tu mana en Manifold)
 
-Actualizado: 27/12/2026 08:44 (hora de Lima)
+Actualizado: 27/12/2026 08:50 (hora de Lima)
 
-- Capital: **550.57** (empezó con 550)
+- Capital: **560.57** (empezó con 550)
 - Cerradas: 0, ganadas: 0
 - Ganancia o pérdida: +0.00
 
