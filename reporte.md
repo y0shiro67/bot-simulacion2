@@ -1,8 +1,8 @@
 # Reporte del bot (plata ficticia)
 
-Actualizado: 27/12/2026 08:50 (hora de Lima)
+Actualizado: 27/12/2026 08:54 (hora de Lima)
 
-- Capital: **981.14** (empezó con 1000)
+- Capital: **980.20** (empezó con 1000)
 - Cerradas: 0, ganadas: 0
 - Ganancia o pérdida: +0.00
 
@@ -11,7 +11,7 @@ Actualizado: 27/12/2026 08:50 (hora de Lima)
 - SÍ · puso 18.15, vale 12.71 · Will the United States conduct a military strike against Cuba in 2026?
 - SÍ · puso 13.55, vale 8.87 · Will a FOURTH Millennium Prize problem be solved by the end of 2026?
 - SÍ · puso 11.89, vale 11.23 · Will we conclude Tesla launched level 4 robotaxis in summer 2025?
-- NO · puso 25.81, vale 27.49 · Will the US and Iran be at war on January 1st, 2027?
+- NO · puso 25.81, vale 26.55 · Will the US and Iran be at war on January 1st, 2027?
 - NO · puso 21.56, vale 24.40 · US Average Gas Price Is $3.333 or less on any day in November or December 2026?
 - SÍ · puso 21.03, vale 7.53 · Will Chat GPT remove or hide their 'ai can make mistakes' disclaimer from website page at any point by the end of 2026?
 - SÍ · puso 30.00, vale 28.82 · Donut Battery is essentially Lithium free?
