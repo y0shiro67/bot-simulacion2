@@ -25,9 +25,16 @@ COSTO = 0.01             # tu apuesta mueve el precio ~1 punto (Manifold hoy no 
 def pedir(ruta, **params):
     url = f"{API}/{ruta}?{urllib.parse.urlencode(params)}"
     pedido = urllib.request.Request(url, headers={"User-Agent": "bot-simulacion"})
-    with urllib.request.urlopen(pedido, timeout=30) as respuesta:
-        time.sleep(0.2)  # para no saturar la API
-        return json.load(respuesta)
+    for intento in range(5):
+        try:
+            with urllib.request.urlopen(pedido, timeout=30) as respuesta:
+                time.sleep(0.2)  # para no saturar la API
+                return json.load(respuesta)
+        except OSError as fallo:
+            codigo = getattr(fallo, "code", None)
+            if intento == 4 or (codigo and codigo != 429 and codigo < 500):
+                raise  # sin más intentos, o error que no se arregla repitiendo
+            time.sleep(2 ** (intento + 1))  # espera 2, 4, 8 y 16 segundos
 
 
 # 1. ESCANEO
