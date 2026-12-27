@@ -1,0 +1,97 @@
+{
+ "efectivo": 454.5801180545033,
+ "abiertas": [
+  {
+   "id": "i95HLfK9N6hu5H7orfNj",
+   "pregunta": "Will AI wipe out humanity by 2030? [resolves N/A in 2027]",
+   "lado": "SÍ",
+   "precio": 0.10634647150750717,
+   "monto": 12,
+   "p_mercado": 0.10558104598344337,
+   "p_bot": 0.19852226944700943
+  },
+  {
+   "id": "yOOAnnpAQU",
+   "pregunta": "Will the United States conduct a military strike against Cuba in 2026?",
+   "lado": "SÍ",
+   "precio": 0.11682200150491294,
+   "monto": 8,
+   "p_mercado": 0.11463975316000935,
+   "p_bot": 0.17568042710704046
+  },
+  {
+   "id": "OZs0tAAnsp",
+   "pregunta": "Will we conclude Tesla launched level 4 robotaxis in summer 2025?",
+   "lado": "SÍ",
+   "precio": 0.11931333980645437,
+   "monto": 6,
+   "p_mercado": 0.11784589239963697,
+   "p_bot": 0.16933482887952767
+  },
+  {
+   "id": "9lOnq0ANlR",
+   "pregunta": "Bitcoin above $55k before the end of 2026?",
+   "lado": "SÍ",
+   "precio": 0.13291603315975492,
+   "monto": 10,
+   "p_mercado": 0.13000000000000003,
+   "p_bot": 0.20404902227446298
+  },
+  {
+   "id": "CZRqAEQ29Q",
+   "pregunta": "US Average Gas Price Is $3.333 or less on any day in November or December 2026?",
+   "lado": "NO",
+   "precio": 0.3054113472467157,
+   "monto": 10,
+   "p_mercado": 0.7000000000000001,
+   "p_bot": 0.6365597683496027
+  },
+  {
+   "id": "pUncsZnp2u",
+   "pregunta": "Will the US and Iran be at war on January 1st, 2027?",
+   "lado": "NO",
+   "precio": 0.13985555213755668,
+   "monto": 14,
+   "p_mercado": 0.864268874542177,
+   "p_bot": 0.7611804708321368
+  },
+  {
+   "id": "y9puPEnOPC",
+   "pregunta": "Will Kamoa-Kakula Project 95 be fully commissioned by 2026-12-31?",
+   "lado": "SÍ",
+   "precio": 0.24093819121850046,
+   "monto": 16,
+   "p_mercado": 0.2403980987508458,
+   "p_bot": 0.3464036600639511
+  },
+  {
+   "id": "lgtpnC0dSl",
+   "pregunta": "US military action in Cuba before 2027",
+   "lado": "SÍ",
+   "precio": 0.1296722145662166,
+   "monto": 3.419881945496668,
+   "p_mercado": 0.11999999999999986,
+   "p_bot": 0.18755600164875028
+  },
+  {
+   "id": "gp28ZcLNhy",
+   "pregunta": "Will at least one of my 4 chatgpt accounts be reactivated before EOY 2026?",
+   "lado": "SÍ",
+   "precio": 0.10901047435306856,
+   "monto": 8,
+   "p_mercado": 0.10680887416326192,
+   "p_bot": 0.17266340261073468
+  },
+  {
+   "id": "lEgdtgcy0S",
+   "pregunta": "Tesla delivers Robotaxi before 2027 and MKBHD shaves head?",
+   "lado": "SÍ",
+   "precio": 0.15885703631331527,
+   "monto": 8,
+   "p_mercado": 0.15641270074672337,
+   "p_bot": 0.21537849407540968
+  }
+ ],
+ "cerradas": [],
+ "inicial": 550
+}
