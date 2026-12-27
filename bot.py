@@ -9,7 +9,9 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 API = "https://api.manifold.markets/v0"
-ESTADO, REPORTE = "estado.json", "reporte.md"
+CLAVE = os.environ.get("MANIFOLD_API_KEY", "")  # vacía = solo simulación
+ESTADO, REPORTE = (("estado_mana.json", "reporte_mana.md") if CLAVE
+                   else ("estado.json", "reporte.md"))
 
 # Ajustes (puedes cambiarlos)
 CAPITAL = 1000.0         # monedas ficticias
@@ -35,6 +37,25 @@ def pedir(ruta, **params):
             if intento == 4 or (codigo and codigo != 429 and codigo < 500):
                 raise  # sin más intentos, o error que no se arregla repitiendo
             time.sleep(2 ** (intento + 1))  # espera 2, 4, 8 y 16 segundos
+
+
+def mi_cuenta(ruta, datos=None):
+    """Pedidos con tu clave. Las apuestas NO se reintentan, para no duplicarlas."""
+    pedido = urllib.request.Request(
+        f"{API}/{ruta}", data=json.dumps(datos).encode() if datos else None,
+        headers={"Authorization": f"Key {CLAVE}", "Content-Type": "application/json",
+                 "User-Agent": "bot-simulacion"})
+    with urllib.request.urlopen(pedido, timeout=30) as respuesta:
+        return json.load(respuesta)
+
+
+def apostar_mana(m, lado, monto):
+    p = m["probability"]
+    limite = p + 0.02 if lado == "SÍ" else p - 0.02  # no aceptar un precio peor
+    return mi_cuenta("bet", {"contractId": m["id"], "amount": int(monto),
+                             "outcome": "YES" if lado == "SÍ" else "NO",
+                             "limitProb": round(min(max(limite, 0.01), 0.99), 2),
+                             "expiresMillisAfter": 60_000})
 
 
 # 1. ESCANEO
@@ -93,6 +114,12 @@ def monto_apuesta(q, precio, capital):
 def apostar(e):
     vistos = {a["id"] for a in e["abiertas"] + e["cerradas"]}
     modelo = cargar_modelo()
+    if CLAVE:
+        yo = mi_cuenta("me")
+        e["efectivo"] = yo["balance"]
+        e.setdefault("inicial", yo["balance"])
+        # nunca repetir un mercado donde tu cuenta ya apostó
+        vistos |= {a["contractId"] for a in pedir("bets", userId=yo["id"], limit=1000)}
     for m in escanear():
         if len(e["abiertas"]) >= MAX_ABIERTAS:
             break
@@ -110,6 +137,15 @@ def apostar(e):
         monto = round(min(monto, e["efectivo"]), 2)
         if monto < 1:
             continue
+        if CLAVE:
+            try:
+                r = apostar_mana(m, lado, monto)
+            except OSError as fallo:
+                print("No se pudo apostar:", fallo)
+                continue
+            if r.get("amount", 0) <= 0 or r.get("shares", 0) <= 0:
+                continue  # no se llenó al precio pedido
+            monto, precio = r["amount"], r["amount"] / r["shares"]
         e["efectivo"] -= monto
         e["abiertas"].append({"id": m["id"], "pregunta": m["question"],
                               "lado": lado, "precio": precio, "monto": monto,
@@ -152,9 +188,9 @@ def liquidar(e):
 def reportar(e):
     c = e["cerradas"]
     hora = datetime.now(timezone(timedelta(hours=-5)))
-    t = ["# Reporte del bot (plata ficticia)", "",
+    t = ["# Reporte del bot (tu mana en Manifold)" if CLAVE else "# Reporte del bot (plata ficticia)", "",
          f"Actualizado: {hora:%d/%m/%Y %H:%M} (hora de Lima)", "",
-         f"- Capital: **{capital_total(e):.2f}** (empezó con {CAPITAL:.0f})",
+         f"- Capital: **{capital_total(e):.2f}** (empezó con {e.get('inicial', CAPITAL):.0f})",
          f"- Cerradas: {len(c)}, ganadas: {sum(x['ganancia'] > 0 for x in c)}",
          f"- Ganancia o pérdida: {sum(x['ganancia'] for x in c):+.2f}"]
     if c:
