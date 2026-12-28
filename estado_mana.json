@@ -1,5 +1,5 @@
 {
- "efectivo": 464.5801180545033,
+ "efectivo": 630.4336516668691,
  "abiertas": [
   {
    "id": "i95HLfK9N6hu5H7orfNj",
@@ -10,16 +10,6 @@
    "p_mercado": 0.10558104598344337,
    "p_bot": 0.19852226944700943,
    "valor": 11.283872261951734
-  },
-  {
-   "id": "yOOAnnpAQU",
-   "pregunta": "Will the United States conduct a military strike against Cuba in 2026?",
-   "lado": "SÍ",
-   "precio": 0.11682200150491294,
-   "monto": 8,
-   "p_mercado": 0.11463975316000935,
-   "p_bot": 0.17568042710704046,
-   "valor": 67.9878417342363
   },
   {
    "id": "OZs0tAAnsp",
@@ -39,7 +29,7 @@
    "monto": 10,
    "p_mercado": 0.13000000000000003,
    "p_bot": 0.20404902227446298,
-   "valor": 3.7617734152435807
+   "valor": 2.724776875232059
   },
   {
    "id": "CZRqAEQ29Q",
@@ -49,7 +39,7 @@
    "monto": 10,
    "p_mercado": 0.7000000000000001,
    "p_bot": 0.6365597683496027,
-   "valor": 8.840535966788751
+   "valor": 9.934077890204998
   },
   {
    "id": "pUncsZnp2u",
@@ -59,7 +49,7 @@
    "monto": 14,
    "p_mercado": 0.864268874542177,
    "p_bot": 0.7611804708321368,
-   "valor": 12.108496533792938
+   "valor": 10.103121125672736
   },
   {
    "id": "y9puPEnOPC",
@@ -70,16 +60,6 @@
    "p_mercado": 0.2403980987508458,
    "p_bot": 0.3464036600639511,
    "valor": 15.920770583526828
-  },
-  {
-   "id": "lgtpnC0dSl",
-   "pregunta": "US military action in Cuba before 2027",
-   "lado": "SÍ",
-   "precio": 0.1296722145662166,
-   "monto": 3.419881945496668,
-   "p_mercado": 0.11999999999999986,
-   "p_bot": 0.18755600164875028,
-   "valor": 26.109549662335837
   },
   {
    "id": "gp28ZcLNhy",
@@ -100,8 +80,51 @@
    "p_mercado": 0.15641270074672337,
    "p_bot": 0.21537849407540968,
    "valor": 7.766742468580597
+  },
+  {
+   "id": "hNNg0Pu280",
+   "pregunta": "Will Miguel Díaz-Canel be leader of Cuba on January 1st 2027?",
+   "lado": "NO",
+   "precio": 0.11002605767954042,
+   "monto": 14,
+   "p_mercado": 0.8912580599269042,
+   "p_bot": 0.8097246710613814
+  },
+  {
+   "id": "g5ScEgtOpQ",
+   "pregunta": "Will at least one U.S. state enact a binding statewide moratorium on new hyperscale data centers before 2027?",
+   "lado": "NO",
+   "precio": 0.14760182130101526,
+   "monto": 15,
+   "p_mercado": 0.8568758192060446,
+   "p_bot": 0.7735116609273769
   }
  ],
- "cerradas": [],
+ "cerradas": [
+  {
+   "id": "yOOAnnpAQU",
+   "pregunta": "Will the United States conduct a military strike against Cuba in 2026?",
+   "lado": "SÍ",
+   "precio": 0.11682200150491294,
+   "monto": 8,
+   "p_mercado": 0.11463975316000935,
+   "p_bot": 0.17568042710704046,
+   "valor": 67.9878417342363,
+   "resultado": 1.0,
+   "ganancia": 60.48
+  },
+  {
+   "id": "lgtpnC0dSl",
+   "pregunta": "US military action in Cuba before 2027",
+   "lado": "SÍ",
+   "precio": 0.1296722145662166,
+   "monto": 3.419881945496668,
+   "p_mercado": 0.11999999999999986,
+   "p_bot": 0.18755600164875028,
+   "valor": 26.109549662335837,
+   "resultado": 1.0,
+   "ganancia": 22.95
+  }
+ ],
  "inicial": 550
 }

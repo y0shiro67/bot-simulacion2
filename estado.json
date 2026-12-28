@@ -1,5 +1,5 @@
 {
- "efectivo": 790.3700000000001,
+ "efectivo": 875.9547058823531,
  "abiertas": [
   {
    "id": "i95HLfK9N6hu5H7orfNj",
@@ -12,16 +12,6 @@
    "valor": 20.28879372086592
   },
   {
-   "id": "yOOAnnpAQU",
-   "pregunta": "Will the United States conduct a military strike against Cuba in 2026?",
-   "lado": "SÍ",
-   "precio": 0.17,
-   "monto": 18.15,
-   "p_mercado": 0.16,
-   "p_bot": 0.23026365277809138,
-   "valor": 105.99701092020452
-  },
-  {
    "id": "yuOEOql59l",
    "pregunta": "Will a FOURTH Millennium Prize problem be solved by the end of 2026?",
    "lado": "SÍ",
@@ -29,7 +19,7 @@
    "monto": 13.55,
    "p_mercado": 0.08082846883660547,
    "p_bot": 0.14010161214272263,
-   "valor": 6.425561641450288
+   "valor": 6.960057214378187
   },
   {
    "id": "OZs0tAAnsp",
@@ -49,7 +39,7 @@
    "monto": 25.81,
    "p_mercado": 0.876603276077381,
    "p_bot": 0.77715233134845,
-   "valor": 23.40371166188294
+   "valor": 19.527654242657302
   },
   {
    "id": "CZRqAEQ29Q",
@@ -59,7 +49,7 @@
    "monto": 21.56,
    "p_mercado": 0.7352935053352342,
    "p_bot": 0.6627379105470829,
-   "valor": 21.190616578264073
+   "valor": 23.811818245043607
   },
   {
    "id": "6N9nCIpUlU",
@@ -69,7 +59,7 @@
    "monto": 21.03,
    "p_mercado": 0.1064845151278053,
    "p_bot": 0.190808249023123,
-   "valor": 1.8053901822852731
+   "valor": 1.7191260509748836
   },
   {
    "id": "SAIUNdCI8U",
@@ -79,7 +69,7 @@
    "monto": 30.0,
    "p_mercado": 0.24465210400904455,
    "p_bot": 0.3442680982574415,
-   "valor": 28.82192216252278
+   "valor": 28.852525035338374
   },
   {
    "id": "y9puPEnOPC",
@@ -99,8 +89,30 @@
    "monto": 14.19,
    "p_mercado": 0.08681579604049343,
    "p_bot": 0.14809167469660178,
-   "valor": 7.328349598068174
+   "valor": 5.308165940435663
+  },
+  {
+   "id": "hNNg0Pu280",
+   "pregunta": "Will Miguel Díaz-Canel be leader of Cuba on January 1st 2027?",
+   "lado": "NO",
+   "precio": 0.11874194007309578,
+   "monto": 21.18,
+   "p_mercado": 0.8912580599269042,
+   "p_bot": 0.8097246710613814
   }
  ],
- "cerradas": []
+ "cerradas": [
+  {
+   "id": "yOOAnnpAQU",
+   "pregunta": "Will the United States conduct a military strike against Cuba in 2026?",
+   "lado": "SÍ",
+   "precio": 0.17,
+   "monto": 18.15,
+   "p_mercado": 0.16,
+   "p_bot": 0.23026365277809138,
+   "valor": 105.99701092020452,
+   "resultado": 1.0,
+   "ganancia": 88.61
+  }
+ ]
 }
