@@ -1,5 +1,5 @@
 {
- "efectivo": 875.9547058823531,
+ "efectivo": 851.0347058823531,
  "abiertas": [
   {
    "id": "i95HLfK9N6hu5H7orfNj",
@@ -9,7 +9,7 @@
    "monto": 23.45,
    "p_mercado": 0.10558104598344337,
    "p_bot": 0.19852532680957874,
-   "valor": 29.380465796683964
+   "valor": 33.73730732783937
   },
   {
    "id": "yuOEOql59l",
@@ -19,7 +19,7 @@
    "monto": 13.55,
    "p_mercado": 0.08082846883660547,
    "p_bot": 0.14010161214272263,
-   "valor": 6.713987494184219
+   "valor": 5.702501466688718
   },
   {
    "id": "OZs0tAAnsp",
@@ -39,17 +39,7 @@
    "monto": 25.81,
    "p_mercado": 0.876603276077381,
    "p_bot": 0.77715233134845,
-   "valor": 15.869985330905807
-  },
-  {
-   "id": "CZRqAEQ29Q",
-   "pregunta": "US Average Gas Price Is $3.333 or less on any day in November or December 2026?",
-   "lado": "NO",
-   "precio": 0.2747064946647658,
-   "monto": 21.56,
-   "p_mercado": 0.7352935053352342,
-   "p_bot": 0.6627379105470829,
-   "valor": 0.7848376510468098
+   "valor": 9.548729366661865
   },
   {
    "id": "6N9nCIpUlU",
@@ -69,7 +59,7 @@
    "monto": 30.0,
    "p_mercado": 0.24465210400904455,
    "p_bot": 0.3442680982574415,
-   "valor": 36.44730954848662
+   "valor": 36.48322971293939
   },
   {
    "id": "y9puPEnOPC",
@@ -89,7 +79,7 @@
    "monto": 14.19,
    "p_mercado": 0.08681579604049343,
    "p_bot": 0.14809167469660178,
-   "valor": 4.253144581955578
+   "valor": 4.386249679408117
   },
   {
    "id": "hNNg0Pu280",
@@ -99,7 +89,16 @@
    "monto": 21.18,
    "p_mercado": 0.8912580599269042,
    "p_bot": 0.8097246710613814,
-   "valor": 7.798305946932396
+   "valor": 6.735037961789132
+  },
+  {
+   "id": "PqnlPn2UhN",
+   "pregunta": "AI beats Minecraft (RSG) in under 10 minutes before 2027?",
+   "lado": "SÍ",
+   "precio": 0.15000000000000013,
+   "monto": 24.92,
+   "p_mercado": 0.14000000000000012,
+   "p_bot": 0.23359275997345114
   }
  ],
  "cerradas": [
@@ -114,6 +113,18 @@
    "valor": 105.99701092020452,
    "resultado": 1.0,
    "ganancia": 88.61
+  },
+  {
+   "id": "CZRqAEQ29Q",
+   "pregunta": "US Average Gas Price Is $3.333 or less on any day in November or December 2026?",
+   "lado": "NO",
+   "precio": 0.2747064946647658,
+   "monto": 21.56,
+   "p_mercado": 0.7352935053352342,
+   "p_bot": 0.6627379105470829,
+   "valor": 0.7848376510468098,
+   "resultado": 1.0,
+   "ganancia": -21.56
   }
  ]
 }

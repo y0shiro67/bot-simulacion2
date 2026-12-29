@@ -1,5 +1,5 @@
 {
- "efectivo": 811.0584139346015,
+ "efectivo": 940.6371792014056,
  "abiertas": [
   {
    "id": "i95HLfK9N6hu5H7orfNj",
@@ -9,7 +9,7 @@
    "monto": 12,
    "p_mercado": 0.10558104598344337,
    "p_bot": 0.19852226944700943,
-   "valor": 16.34032203232802
+   "valor": 18.763435204037354
   },
   {
    "id": "OZs0tAAnsp",
@@ -29,17 +29,7 @@
    "monto": 10,
    "p_mercado": 0.13000000000000003,
    "p_bot": 0.20404902227446298,
-   "valor": 2.1832154710257488
-  },
-  {
-   "id": "CZRqAEQ29Q",
-   "pregunta": "US Average Gas Price Is $3.333 or less on any day in November or December 2026?",
-   "lado": "NO",
-   "precio": 0.3054113472467157,
-   "monto": 10,
-   "p_mercado": 0.7000000000000001,
-   "p_bot": 0.6365597683496027,
-   "valor": 0.3274272580292098
+   "valor": 2.2515407071965723
   },
   {
    "id": "pUncsZnp2u",
@@ -49,7 +39,7 @@
    "monto": 14,
    "p_mercado": 0.864268874542177,
    "p_bot": 0.7611804708321368,
-   "valor": 8.210734482923357
+   "valor": 4.940274350869771
   },
   {
    "id": "y9puPEnOPC",
@@ -69,7 +59,7 @@
    "monto": 8,
    "p_mercado": 0.10680887416326192,
    "p_bot": 0.17266340261073468,
-   "valor": 7.97763995441489
+   "valor": 7.869447008293965
   },
   {
    "id": "lEgdtgcy0S",
@@ -89,7 +79,7 @@
    "monto": 14,
    "p_mercado": 0.8912580599269042,
    "p_bot": 0.8097246710613814,
-   "valor": 5.5630240543149565
+   "valor": 4.804527860681808
   },
   {
    "id": "PqnlPn2UhN",
@@ -99,7 +89,16 @@
    "monto": 21,
    "p_mercado": 0.12999999999999995,
    "p_bot": 0.2228382737771914,
-   "valor": 21.60157691849629
+   "valor": 21.6015769184963
+  },
+  {
+   "id": "IUNUzy9PhE",
+   "pregunta": "Confirmed overflight of US Military aircraft over Cuba in 2026",
+   "lado": "NO",
+   "precio": 0.47013900204991854,
+   "monto": 20.421234733195895,
+   "p_mercado": 0.5396230722278804,
+   "p_bot": 0.4860258201900849
   }
  ],
  "cerradas": [
@@ -138,6 +137,18 @@
    "valor": 7.287606939456145,
    "resultado": 0.0,
    "ganancia": 86.62
+  },
+  {
+   "id": "CZRqAEQ29Q",
+   "pregunta": "US Average Gas Price Is $3.333 or less on any day in November or December 2026?",
+   "lado": "NO",
+   "precio": 0.3054113472467157,
+   "monto": 10,
+   "p_mercado": 0.7000000000000001,
+   "p_bot": 0.6365597683496027,
+   "valor": 0.3274272580292098,
+   "resultado": 1.0,
+   "ganancia": -10.0
   }
  ],
  "inicial": 550
