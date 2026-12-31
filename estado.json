@@ -1,5 +1,5 @@
 {
- "efectivo": 851.0347058823531,
+ "efectivo": 830.0447058823531,
  "abiertas": [
   {
    "id": "i95HLfK9N6hu5H7orfNj",
@@ -19,7 +19,7 @@
    "monto": 13.55,
    "p_mercado": 0.08082846883660547,
    "p_bot": 0.14010161214272263,
-   "valor": 4.495813955857384
+   "valor": 2.98364602498707
   },
   {
    "id": "OZs0tAAnsp",
@@ -39,17 +39,7 @@
    "monto": 25.81,
    "p_mercado": 0.876603276077381,
    "p_bot": 0.77715233134845,
-   "valor": 3.801072300879194
-  },
-  {
-   "id": "6N9nCIpUlU",
-   "pregunta": "Will Chat GPT remove or hide their 'ai can make mistakes' disclaimer from website page at any point by the end of 2026?",
-   "lado": "SÍ",
-   "precio": 0.11648451512780529,
-   "monto": 21.03,
-   "p_mercado": 0.1064845151278053,
-   "p_bot": 0.190808249023123,
-   "valor": 1.8054133321719161
+   "valor": 3.7396290953690974
   },
   {
    "id": "SAIUNdCI8U",
@@ -59,7 +49,7 @@
    "monto": 30.0,
    "p_mercado": 0.24465210400904455,
    "p_bot": 0.3442680982574415,
-   "valor": 47.700910859568914
+   "valor": 48.011007346929546
   },
   {
    "id": "y9puPEnOPC",
@@ -79,7 +69,7 @@
    "monto": 14.19,
    "p_mercado": 0.08681579604049343,
    "p_bot": 0.14809167469660178,
-   "valor": 2.4161221136327873
+   "valor": 1.710278847758469
   },
   {
    "id": "hNNg0Pu280",
@@ -89,7 +79,7 @@
    "monto": 21.18,
    "p_mercado": 0.8912580599269042,
    "p_bot": 0.8097246710613814,
-   "valor": 8.866892937394683
+   "valor": 8.792758406065605
   },
   {
    "id": "PqnlPn2UhN",
@@ -100,6 +90,15 @@
    "p_mercado": 0.14000000000000012,
    "p_bot": 0.23359275997345114,
    "valor": 36.5493333333333
+  },
+  {
+   "id": "wlQ2ebz1Ln0DI2iRVX6R",
+   "pregunta": "Will NASA's moon time zone be named \"Coordinated Lunar Time (LTC)\"?",
+   "lado": "NO",
+   "precio": 0.27785300577228844,
+   "monto": 20.99,
+   "p_mercado": 0.7321469942277116,
+   "p_bot": 0.6634967125997983
   }
  ],
  "cerradas": [
@@ -126,6 +125,18 @@
    "valor": 0.7848376510468098,
    "resultado": 1.0,
    "ganancia": -21.56
+  },
+  {
+   "id": "6N9nCIpUlU",
+   "pregunta": "Will Chat GPT remove or hide their 'ai can make mistakes' disclaimer from website page at any point by the end of 2026?",
+   "lado": "SÍ",
+   "precio": 0.11648451512780529,
+   "monto": 21.03,
+   "p_mercado": 0.1064845151278053,
+   "p_bot": 0.190808249023123,
+   "valor": 1.8054133321719161,
+   "resultado": 0.0,
+   "ganancia": -21.03
   }
  ]
 }
