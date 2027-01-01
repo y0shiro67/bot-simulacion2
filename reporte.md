@@ -1,25 +1,26 @@
 # Reporte del bot (plata ficticia)
 
-Actualizado: 01/01/2027 08:13 (hora de Lima)
+Actualizado: 01/01/2027 14:04 (hora de Lima)
 
-- Capital: **1168.93** (empezó con 1000)
-- Cerradas: 5, ganadas: 1
-- Ganancia o pérdida: +10.65
-- Error del bot: 0.160 · del mercado: 0.161 (menor es mejor)
+- Capital: **1316.84** (empezó con 1000)
+- Cerradas: 8, ganadas: 2
+- Ganancia o pérdida: +113.27
+- Error del bot: 0.178 · del mercado: 0.193 (menor es mejor)
 
 ## Abiertas
 - SÍ · puso 23.45, vale 34.48 · Will AI wipe out humanity by 2030? [resolves N/A in 2027]
-- SÍ · puso 13.55, vale 1.42 · Will a FOURTH Millennium Prize problem be solved by the end of 2026?
 - SÍ · puso 11.89, vale 8.40 · Will we conclude Tesla launched level 4 robotaxis in summer 2025?
-- NO · puso 25.81, vale 3.54 · Will the US and Iran be at war on January 1st, 2027?
 - SÍ · puso 30.00, vale 64.83 · Donut Battery is essentially Lithium free?
 - SÍ · puso 30.00, vale 38.86 · Will Kamoa-Kakula Project 95 be fully commissioned by 2026-12-31?
 - SÍ · puso 24.92, vale 164.47 · AI beats Minecraft (RSG) in under 10 minutes before 2027?
-- NO · puso 20.99, vale 13.34 · Will NASA's moon time zone be named "Coordinated Lunar Time (LTC)"?
+- NO · puso 20.99, vale 15.85 · Will NASA's moon time zone be named "Coordinated Lunar Time (LTC)"?
 - NO · puso 28.13, vale 46.04 · Will a critically acclaimed video game feature AI-generated dialogue in 2026?
-- NO · puso 27.96, vale 19.58 · Will the Rose Bowl game happen as scheduled?
+- SÍ · puso 26.07, vale 26.07 · Will the US pass a federal AI law before Dec 31, 2026?
 
 ## Últimas cerradas
+- +141.98 · NO · Will the Rose Bowl game happen as scheduled?
+- -25.81 · NO · Will the US and Iran be at war on January 1st, 2027?
+- -13.55 · SÍ · Will a FOURTH Millennium Prize problem be solved by the end of 2026?
 - -21.18 · NO · Will Miguel Díaz-Canel be leader of Cuba on January 1st 2027?
 - -14.19 · SÍ · Bitcoin above $55k before the end of 2026?
 - -21.03 · SÍ · Will Chat GPT remove or hide their 'ai can make mistakes' disclaimer from website page at any point by the end of 2026?

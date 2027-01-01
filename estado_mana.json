@@ -1,5 +1,5 @@
 {
- "efectivo": 791.0124169336732,
+ "efectivo": 998.7043185075902,
  "abiertas": [
   {
    "id": "i95HLfK9N6hu5H7orfNj",
@@ -9,7 +9,7 @@
    "monto": 12,
    "p_mercado": 0.10558104598344337,
    "p_bot": 0.19852226944700943,
-   "valor": 19.178668104862176
+   "valor": 19.1747547573119
   },
   {
    "id": "OZs0tAAnsp",
@@ -20,16 +20,6 @@
    "p_mercado": 0.11784589239963697,
    "p_bot": 0.16933482887952767,
    "valor": 4.544575016470391
-  },
-  {
-   "id": "pUncsZnp2u",
-   "pregunta": "Will the US and Iran be at war on January 1st, 2027?",
-   "lado": "NO",
-   "precio": 0.13985555213755668,
-   "monto": 14,
-   "p_mercado": 0.864268874542177,
-   "p_bot": 0.7611804708321368,
-   "valor": 1.8331202789203505
   },
   {
    "id": "y9puPEnOPC",
@@ -79,7 +69,7 @@
    "monto": 16,
    "p_mercado": 0.8313877091135056,
    "p_bot": 0.7676576216399135,
-   "valor": 16.309626979385392
+   "valor": 19.38474399016758
   },
   {
    "id": "uNTCQirqLmaMtbl4HH34",
@@ -92,13 +82,13 @@
    "valor": 43.410641329473414
   },
   {
-   "id": "t2SRhAO2ZQ",
-   "pregunta": "Will the Rose Bowl game happen as scheduled?",
-   "lado": "NO",
-   "precio": 0.12248813570419692,
-   "monto": 26,
-   "p_mercado": 0.8847960599298472,
-   "p_bot": 0.7909258582789125
+   "id": "TvS3yiejug",
+   "pregunta": "Will the US pass a federal AI law before Dec 31, 2026?",
+   "lado": "SÍ",
+   "precio": 0.0992526206623321,
+   "monto": 4.573554590660201,
+   "p_mercado": 0.08958387843974805,
+   "p_bot": 0.1708860894120915
   }
  ],
  "cerradas": [
@@ -185,6 +175,29 @@
    "valor": 7.772913736078136,
    "resultado": 0.0,
    "ganancia": -8.0
+  },
+  {
+   "id": "pUncsZnp2u",
+   "pregunta": "Will the US and Iran be at war on January 1st, 2027?",
+   "lado": "NO",
+   "precio": 0.13985555213755668,
+   "monto": 14,
+   "p_mercado": 0.864268874542177,
+   "p_bot": 0.7611804708321368,
+   "valor": 1.8331202789203505,
+   "resultado": 1.0,
+   "ganancia": -14.0
+  },
+  {
+   "id": "t2SRhAO2ZQ",
+   "pregunta": "Will the Rose Bowl game happen as scheduled?",
+   "lado": "NO",
+   "precio": 0.12248813570419692,
+   "monto": 26,
+   "p_mercado": 0.8847960599298472,
+   "p_bot": 0.7909258582789125,
+   "resultado": 0.0,
+   "ganancia": 186.27
   }
  ],
  "inicial": 550

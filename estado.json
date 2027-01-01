@@ -1,5 +1,5 @@
 {
- "efectivo": 773.9547058823531,
+ "efectivo": 917.8274202055294,
  "abiertas": [
   {
    "id": "i95HLfK9N6hu5H7orfNj",
@@ -9,17 +9,7 @@
    "monto": 23.45,
    "p_mercado": 0.10558104598344337,
    "p_bot": 0.19852532680957874,
-   "valor": 34.48391048634539
-  },
-  {
-   "id": "yuOEOql59l",
-   "pregunta": "Will a FOURTH Millennium Prize problem be solved by the end of 2026?",
-   "lado": "SÍ",
-   "precio": 0.09082846883660546,
-   "monto": 13.55,
-   "p_mercado": 0.08082846883660547,
-   "p_bot": 0.14010161214272263,
-   "valor": 1.4174179986900293
+   "valor": 34.4768741517111
   },
   {
    "id": "OZs0tAAnsp",
@@ -30,16 +20,6 @@
    "p_mercado": 0.11784589239963697,
    "p_bot": 0.16933482887952767,
    "valor": 8.404775248058991
-  },
-  {
-   "id": "pUncsZnp2u",
-   "pregunta": "Will the US and Iran be at war on January 1st, 2027?",
-   "lado": "NO",
-   "precio": 0.13339672392261903,
-   "monto": 25.81,
-   "p_mercado": 0.876603276077381,
-   "p_bot": 0.77715233134845,
-   "valor": 3.5431168790997285
   },
   {
    "id": "SAIUNdCI8U",
@@ -79,7 +59,7 @@
    "monto": 20.99,
    "p_mercado": 0.7321469942277116,
    "p_bot": 0.6634967125997983,
-   "valor": 13.337859100416589
+   "valor": 15.852660785271103
   },
   {
    "id": "uNTCQirqLmaMtbl4HH34",
@@ -92,14 +72,13 @@
    "valor": 46.04353207285153
   },
   {
-   "id": "t2SRhAO2ZQ",
-   "pregunta": "Will the Rose Bowl game happen as scheduled?",
-   "lado": "NO",
-   "precio": 0.16452602932320526,
-   "monto": 27.96,
-   "p_mercado": 0.8454739706767948,
-   "p_bot": 0.7455365103744744,
-   "valor": 19.578070276246297
+   "id": "TvS3yiejug",
+   "pregunta": "Will the US pass a federal AI law before Dec 31, 2026?",
+   "lado": "SÍ",
+   "precio": 0.09958387843974804,
+   "monto": 26.07,
+   "p_mercado": 0.08958387843974805,
+   "p_bot": 0.1708860894120915
   }
  ],
  "cerradas": [
@@ -162,6 +141,42 @@
    "valor": 8.792758406065605,
    "resultado": 1.0,
    "ganancia": -21.18
+  },
+  {
+   "id": "yuOEOql59l",
+   "pregunta": "Will a FOURTH Millennium Prize problem be solved by the end of 2026?",
+   "lado": "SÍ",
+   "precio": 0.09082846883660546,
+   "monto": 13.55,
+   "p_mercado": 0.08082846883660547,
+   "p_bot": 0.14010161214272263,
+   "valor": 1.4174179986900293,
+   "resultado": 0.0,
+   "ganancia": -13.55
+  },
+  {
+   "id": "pUncsZnp2u",
+   "pregunta": "Will the US and Iran be at war on January 1st, 2027?",
+   "lado": "NO",
+   "precio": 0.13339672392261903,
+   "monto": 25.81,
+   "p_mercado": 0.876603276077381,
+   "p_bot": 0.77715233134845,
+   "valor": 3.5431168790997285,
+   "resultado": 1.0,
+   "ganancia": -25.81
+  },
+  {
+   "id": "t2SRhAO2ZQ",
+   "pregunta": "Will the Rose Bowl game happen as scheduled?",
+   "lado": "NO",
+   "precio": 0.16452602932320526,
+   "monto": 27.96,
+   "p_mercado": 0.8454739706767948,
+   "p_bot": 0.7455365103744744,
+   "valor": 19.578070276246297,
+   "resultado": 0.0,
+   "ganancia": 141.98
   }
  ]
 }
