@@ -1,25 +1,26 @@
 # Reporte del bot (tu mana en Manifold)
 
-Actualizado: 01/01/2027 02:31 (hora de Lima)
+Actualizado: 01/01/2027 08:13 (hora de Lima)
 
-- Capital: **1100.08** (empezó con 550)
-- Cerradas: 6, ganadas: 3
-- Ganancia o pérdida: +136.05
-- Error del bot: 0.358 · del mercado: 0.402 (menor es mejor)
+- Capital: **1114.16** (empezó con 550)
+- Cerradas: 7, ganadas: 3
+- Ganancia o pérdida: +128.05
+- Error del bot: 0.311 · del mercado: 0.346 (menor es mejor)
 
 ## Abiertas
-- SÍ · puso 12.00, vale 16.93 · Will AI wipe out humanity by 2030? [resolves N/A in 2027]
+- SÍ · puso 12.00, vale 19.18 · Will AI wipe out humanity by 2030? [resolves N/A in 2027]
 - SÍ · puso 6.00, vale 4.54 · Will we conclude Tesla launched level 4 robotaxis in summer 2025?
-- NO · puso 14.00, vale 2.11 · Will the US and Iran be at war on January 1st, 2027?
+- NO · puso 14.00, vale 1.83 · Will the US and Iran be at war on January 1st, 2027?
 - SÍ · puso 16.00, vale 21.54 · Will Kamoa-Kakula Project 95 be fully commissioned by 2026-12-31?
-- SÍ · puso 8.00, vale 7.77 · Will at least one of my 4 chatgpt accounts be reactivated before EOY 2026?
 - SÍ · puso 8.00, vale 2.08 · Tesla delivers Robotaxi before 2027 and MKBHD shaves head?
 - SÍ · puso 21.00, vale 152.75 · AI beats Minecraft (RSG) in under 10 minutes before 2027?
 - NO · puso 20.42, vale 35.50 · Confirmed overflight of US Military aircraft over Cuba in 2026
-- NO · puso 16.00, vale 16.44 · Will NASA's moon time zone be named "Coordinated Lunar Time (LTC)"?
+- NO · puso 16.00, vale 16.31 · Will NASA's moon time zone be named "Coordinated Lunar Time (LTC)"?
 - NO · puso 26.00, vale 43.41 · Will a critically acclaimed video game feature AI-generated dialogue in 2026?
+- NO · puso 26.00, vale 26.00 · Will the Rose Bowl game happen as scheduled?
 
 ## Últimas cerradas
+- -8.00 · SÍ · Will at least one of my 4 chatgpt accounts be reactivated before EOY 2026?
 - -14.00 · NO · Will Miguel Díaz-Canel be leader of Cuba on January 1st 2027?
 - -10.00 · SÍ · Bitcoin above $55k before the end of 2026?
 - -10.00 · NO · US Average Gas Price Is $3.333 or less on any day in November or December 2026?
