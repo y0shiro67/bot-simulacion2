@@ -1,5 +1,5 @@
 {
- "efectivo": 839.0124169336732,
+ "efectivo": 797.0124169336732,
  "abiertas": [
   {
    "id": "i95HLfK9N6hu5H7orfNj",
@@ -22,16 +22,6 @@
    "valor": 4.544575016470391
   },
   {
-   "id": "9lOnq0ANlR",
-   "pregunta": "Bitcoin above $55k before the end of 2026?",
-   "lado": "SÍ",
-   "precio": 0.13291603315975492,
-   "monto": 10,
-   "p_mercado": 0.13000000000000003,
-   "p_bot": 0.20404902227446298,
-   "valor": 0.8779168373527396
-  },
-  {
    "id": "pUncsZnp2u",
    "pregunta": "Will the US and Iran be at war on January 1st, 2027?",
    "lado": "NO",
@@ -39,7 +29,7 @@
    "monto": 14,
    "p_mercado": 0.864268874542177,
    "p_bot": 0.7611804708321368,
-   "valor": 1.9347907969955243
+   "valor": 2.1058247378774078
   },
   {
    "id": "y9puPEnOPC",
@@ -72,16 +62,6 @@
    "valor": 2.083864671686155
   },
   {
-   "id": "hNNg0Pu280",
-   "pregunta": "Will Miguel Díaz-Canel be leader of Cuba on January 1st 2027?",
-   "lado": "NO",
-   "precio": 0.11002605767954042,
-   "monto": 14,
-   "p_mercado": 0.8912580599269042,
-   "p_bot": 0.8097246710613814,
-   "valor": 6.2724297879034
-  },
-  {
    "id": "PqnlPn2UhN",
    "pregunta": "AI beats Minecraft (RSG) in under 10 minutes before 2027?",
    "lado": "SÍ",
@@ -89,7 +69,7 @@
    "monto": 21,
    "p_mercado": 0.12999999999999995,
    "p_bot": 0.2228382737771914,
-   "valor": 33.94533515763701
+   "valor": 55.98109678719937
   },
   {
    "id": "IUNUzy9PhE",
@@ -99,7 +79,25 @@
    "monto": 20.421234733195895,
    "p_mercado": 0.5396230722278804,
    "p_bot": 0.4860258201900849,
-   "valor": 29.975700755490614
+   "valor": 35.49913533852805
+  },
+  {
+   "id": "wlQ2ebz1Ln0DI2iRVX6R",
+   "pregunta": "Will NASA's moon time zone be named \"Coordinated Lunar Time (LTC)\"?",
+   "lado": "NO",
+   "precio": 0.17320672108618532,
+   "monto": 16,
+   "p_mercado": 0.8313877091135056,
+   "p_bot": 0.7676576216399135
+  },
+  {
+   "id": "uNTCQirqLmaMtbl4HH34",
+   "pregunta": "Will a critically acclaimed video game feature AI-generated dialogue in 2026?",
+   "lado": "NO",
+   "precio": 0.14870039217474662,
+   "monto": 26,
+   "p_mercado": 0.8583172937962416,
+   "p_bot": 0.7564423684256141
   }
  ],
  "cerradas": [
@@ -150,6 +148,30 @@
    "valor": 0.3274272580292098,
    "resultado": 1.0,
    "ganancia": -10.0
+  },
+  {
+   "id": "9lOnq0ANlR",
+   "pregunta": "Bitcoin above $55k before the end of 2026?",
+   "lado": "SÍ",
+   "precio": 0.13291603315975492,
+   "monto": 10,
+   "p_mercado": 0.13000000000000003,
+   "p_bot": 0.20404902227446298,
+   "valor": 0.8779168373527396,
+   "resultado": 0.0,
+   "ganancia": -10.0
+  },
+  {
+   "id": "hNNg0Pu280",
+   "pregunta": "Will Miguel Díaz-Canel be leader of Cuba on January 1st 2027?",
+   "lado": "NO",
+   "precio": 0.11002605767954042,
+   "monto": 14,
+   "p_mercado": 0.8912580599269042,
+   "p_bot": 0.8097246710613814,
+   "valor": 6.2724297879034,
+   "resultado": 1.0,
+   "ganancia": -14.0
   }
  ],
  "inicial": 550
