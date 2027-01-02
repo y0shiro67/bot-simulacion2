@@ -1,11 +1,11 @@
 # Reporte del bot (tu mana en Manifold)
 
-Actualizado: 02/01/2027 02:15 (hora de Lima)
+Actualizado: 02/01/2027 08:04 (hora de Lima)
 
-- Capital: **1307.49** (empezó con 550)
-- Cerradas: 11, ganadas: 6
-- Ganancia o pérdida: +456.64
-- Error del bot: 0.336 · del mercado: 0.388 (menor es mejor)
+- Capital: **1275.82** (empezó con 550)
+- Cerradas: 12, ganadas: 6
+- Ganancia o pérdida: +429.64
+- Error del bot: 0.311 · del mercado: 0.357 (menor es mejor)
 
 ## Abiertas
 - SÍ · puso 12.00, vale 19.18 · Will AI wipe out humanity by 2030? [resolves N/A in 2027]
@@ -16,10 +16,10 @@ Actualizado: 02/01/2027 02:15 (hora de Lima)
 - NO · puso 26.00, vale 43.41 · Will a critically acclaimed video game feature AI-generated dialogue in 2026?
 - SÍ · puso 4.57, vale 3.22 · Will the US pass a federal AI law before Dec 31, 2026?
 - NO · puso 17.00, vale 14.80 · At the beginning of 2027, will Americans like Sam Altman more than they like Mark Zuckerberg?
-- SÍ · puso 34.20, vale 34.20 · Is Eliezer Yudkowsky the author of The Waves Arisen?
-- SÍ · puso 27.00, vale 27.00 · Will the world's Total Fertility Rate be reported to have fallen below replacement level before 2027?
+- SÍ · puso 34.20, vale 34.33 · Is Eliezer Yudkowsky the author of The Waves Arisen?
 
 ## Últimas cerradas
+- -27.00 · SÍ · Will the world's Total Fertility Rate be reported to have fallen below replacement level before 2027?
 - +133.30 · SÍ · AI beats Minecraft (RSG) in under 10 minutes before 2027?
 - +23.02 · NO · Confirmed overflight of US Military aircraft over Cuba in 2026
 - +186.27 · NO · Will the Rose Bowl game happen as scheduled?

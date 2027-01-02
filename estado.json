@@ -88,16 +88,8 @@
    "precio": 0.4100000000000002,
    "monto": 39.24,
    "p_mercado": 0.4000000000000002,
-   "p_bot": 0.5172744866733259
-  },
-  {
-   "id": "Bm7kH3U4D2ygJg0RuDto",
-   "pregunta": "Will the world's Total Fertility Rate be reported to have fallen below replacement level before 2027?",
-   "lado": "SÍ",
-   "precio": 0.09406960358604292,
-   "monto": 27.86,
-   "p_mercado": 0.08406960358604293,
-   "p_bot": 0.17124739787068655
+   "p_bot": 0.5172744866733259,
+   "valor": 39.391464684194474
   }
  ],
  "cerradas": [
@@ -208,6 +200,17 @@
    "valor": 164.47199999999984,
    "resultado": 1.0,
    "ganancia": 141.21
+  },
+  {
+   "id": "Bm7kH3U4D2ygJg0RuDto",
+   "pregunta": "Will the world's Total Fertility Rate be reported to have fallen below replacement level before 2027?",
+   "lado": "SÍ",
+   "precio": 0.09406960358604292,
+   "monto": 27.86,
+   "p_mercado": 0.08406960358604293,
+   "p_bot": 0.17124739787068655,
+   "resultado": 0.0,
+   "ganancia": -27.86
   }
  ]
 }
