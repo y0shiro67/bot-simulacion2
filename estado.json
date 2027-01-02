@@ -1,5 +1,5 @@
 {
- "efectivo": 917.8274202055294,
+ "efectivo": 900.0474202055294,
  "abiertas": [
   {
    "id": "i95HLfK9N6hu5H7orfNj",
@@ -9,7 +9,7 @@
    "monto": 23.45,
    "p_mercado": 0.10558104598344337,
    "p_bot": 0.19852532680957874,
-   "valor": 34.4768741517111
+   "valor": 33.785676145609514
   },
   {
    "id": "OZs0tAAnsp",
@@ -59,7 +59,7 @@
    "monto": 20.99,
    "p_mercado": 0.7321469942277116,
    "p_bot": 0.6634967125997983,
-   "valor": 15.852660785271103
+   "valor": 15.756306291128086
   },
   {
    "id": "uNTCQirqLmaMtbl4HH34",
@@ -78,7 +78,17 @@
    "precio": 0.09958387843974804,
    "monto": 26.07,
    "p_mercado": 0.08958387843974805,
-   "p_bot": 0.1708860894120915
+   "p_bot": 0.1708860894120915,
+   "valor": 28.79682981753988
+  },
+  {
+   "id": "CT29jJSoZTa5E7gAXsmw",
+   "pregunta": "At the beginning of 2027, will Americans like Sam Altman more than they like Mark Zuckerberg?",
+   "lado": "NO",
+   "precio": 0.1751851135773479,
+   "monto": 17.78,
+   "p_mercado": 0.8348148864226521,
+   "p_bot": 0.7803310790527964
   }
  ],
  "cerradas": [

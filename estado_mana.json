@@ -1,5 +1,5 @@
 {
- "efectivo": 998.7043185075902,
+ "efectivo": 1025.1409077804528,
  "abiertas": [
   {
    "id": "i95HLfK9N6hu5H7orfNj",
@@ -9,7 +9,7 @@
    "monto": 12,
    "p_mercado": 0.10558104598344337,
    "p_bot": 0.19852226944700943,
-   "valor": 19.1747547573119
+   "valor": 18.790336141012165
   },
   {
    "id": "OZs0tAAnsp",
@@ -52,16 +52,6 @@
    "valor": 152.75400820936656
   },
   {
-   "id": "IUNUzy9PhE",
-   "pregunta": "Confirmed overflight of US Military aircraft over Cuba in 2026",
-   "lado": "NO",
-   "precio": 0.47013900204991854,
-   "monto": 20.421234733195895,
-   "p_mercado": 0.5396230722278804,
-   "p_bot": 0.4860258201900849,
-   "valor": 35.49913533852805
-  },
-  {
    "id": "wlQ2ebz1Ln0DI2iRVX6R",
    "pregunta": "Will NASA's moon time zone be named \"Coordinated Lunar Time (LTC)\"?",
    "lado": "NO",
@@ -69,7 +59,7 @@
    "monto": 16,
    "p_mercado": 0.8313877091135056,
    "p_bot": 0.7676576216399135,
-   "valor": 19.38474399016758
+   "valor": 19.266921043813998
   },
   {
    "id": "uNTCQirqLmaMtbl4HH34",
@@ -88,7 +78,17 @@
    "precio": 0.0992526206623321,
    "monto": 4.573554590660201,
    "p_mercado": 0.08958387843974805,
-   "p_bot": 0.1708860894120915
+   "p_bot": 0.1708860894120915,
+   "valor": 5.068793162491813
+  },
+  {
+   "id": "CT29jJSoZTa5E7gAXsmw",
+   "pregunta": "At the beginning of 2027, will Americans like Sam Altman more than they like Mark Zuckerberg?",
+   "lado": "NO",
+   "precio": 0.16998207016868241,
+   "monto": 17,
+   "p_mercado": 0.8348148864226521,
+   "p_bot": 0.7803310790527964
   }
  ],
  "cerradas": [
@@ -198,6 +198,18 @@
    "p_bot": 0.7909258582789125,
    "resultado": 0.0,
    "ganancia": 186.27
+  },
+  {
+   "id": "IUNUzy9PhE",
+   "pregunta": "Confirmed overflight of US Military aircraft over Cuba in 2026",
+   "lado": "NO",
+   "precio": 0.47013900204991854,
+   "monto": 20.421234733195895,
+   "p_mercado": 0.5396230722278804,
+   "p_bot": 0.4860258201900849,
+   "valor": 35.49913533852805,
+   "resultado": 0.0,
+   "ganancia": 23.02
   }
  ],
  "inicial": 550
