@@ -1,8 +1,8 @@
 # Reporte del bot (tu mana en Manifold)
 
-Actualizado: 01/01/2027 19:53 (hora de Lima)
+Actualizado: 01/01/2027 20:19 (hora de Lima)
 
-- Capital: **1309.60** (empezó con 550)
+- Capital: **1310.09** (empezó con 550)
 - Cerradas: 10, ganadas: 5
 - Ganancia o pérdida: +323.34
 - Error del bot: 0.310 · del mercado: 0.352 (menor es mejor)
@@ -16,7 +16,7 @@ Actualizado: 01/01/2027 19:53 (hora de Lima)
 - NO · puso 16.00, vale 19.27 · Will NASA's moon time zone be named "Coordinated Lunar Time (LTC)"?
 - NO · puso 26.00, vale 43.41 · Will a critically acclaimed video game feature AI-generated dialogue in 2026?
 - SÍ · puso 4.57, vale 5.07 · Will the US pass a federal AI law before Dec 31, 2026?
-- NO · puso 17.00, vale 17.00 · At the beginning of 2027, will Americans like Sam Altman more than they like Mark Zuckerberg?
+- NO · puso 17.00, vale 17.49 · At the beginning of 2027, will Americans like Sam Altman more than they like Mark Zuckerberg?
 
 ## Últimas cerradas
 - +23.02 · NO · Confirmed overflight of US Military aircraft over Cuba in 2026

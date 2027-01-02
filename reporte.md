@@ -1,8 +1,8 @@
 # Reporte del bot (plata ficticia)
 
-Actualizado: 01/01/2027 19:53 (hora de Lima)
+Actualizado: 01/01/2027 20:19 (hora de Lima)
 
-- Capital: **1318.78** (empezó con 1000)
+- Capital: **1318.75** (empezó con 1000)
 - Cerradas: 8, ganadas: 2
 - Ganancia o pérdida: +113.27
 - Error del bot: 0.178 · del mercado: 0.193 (menor es mejor)
@@ -16,7 +16,7 @@ Actualizado: 01/01/2027 19:53 (hora de Lima)
 - NO · puso 20.99, vale 15.76 · Will NASA's moon time zone be named "Coordinated Lunar Time (LTC)"?
 - NO · puso 28.13, vale 46.04 · Will a critically acclaimed video game feature AI-generated dialogue in 2026?
 - SÍ · puso 26.07, vale 28.80 · Will the US pass a federal AI law before Dec 31, 2026?
-- NO · puso 17.78, vale 17.78 · At the beginning of 2027, will Americans like Sam Altman more than they like Mark Zuckerberg?
+- NO · puso 17.78, vale 17.75 · At the beginning of 2027, will Americans like Sam Altman more than they like Mark Zuckerberg?
 
 ## Últimas cerradas
 - +141.98 · NO · Will the Rose Bowl game happen as scheduled?
