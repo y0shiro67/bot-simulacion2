@@ -1,5 +1,5 @@
 {
- "efectivo": 1025.1409077804528,
+ "efectivo": 1118.2424534184884,
  "abiertas": [
   {
    "id": "i95HLfK9N6hu5H7orfNj",
@@ -9,7 +9,7 @@
    "monto": 12,
    "p_mercado": 0.10558104598344337,
    "p_bot": 0.19852226944700943,
-   "valor": 18.790336141012165
+   "valor": 19.18258284531796
   },
   {
    "id": "OZs0tAAnsp",
@@ -42,16 +42,6 @@
    "valor": 2.083864671686155
   },
   {
-   "id": "PqnlPn2UhN",
-   "pregunta": "AI beats Minecraft (RSG) in under 10 minutes before 2027?",
-   "lado": "SÍ",
-   "precio": 0.13610117497869492,
-   "monto": 21,
-   "p_mercado": 0.12999999999999995,
-   "p_bot": 0.2228382737771914,
-   "valor": 152.75400820936656
-  },
-  {
    "id": "wlQ2ebz1Ln0DI2iRVX6R",
    "pregunta": "Will NASA's moon time zone be named \"Coordinated Lunar Time (LTC)\"?",
    "lado": "NO",
@@ -79,7 +69,7 @@
    "monto": 4.573554590660201,
    "p_mercado": 0.08958387843974805,
    "p_bot": 0.1708860894120915,
-   "valor": 5.068793162491813
+   "valor": 3.2249292919628676
   },
   {
    "id": "CT29jJSoZTa5E7gAXsmw",
@@ -89,7 +79,25 @@
    "monto": 17,
    "p_mercado": 0.8348148864226521,
    "p_bot": 0.7803310790527964,
-   "valor": 17.492180421329312
+   "valor": 14.802204028551587
+  },
+  {
+   "id": "fflWitpxJoZi6A7GvrmV",
+   "pregunta": "Is Eliezer Yudkowsky the author of The Waves Arisen?",
+   "lado": "SÍ",
+   "precio": 0.40995929322746044,
+   "monto": 34.1954323512236,
+   "p_mercado": 0.4000000000000002,
+   "p_bot": 0.5172744866733259
+  },
+  {
+   "id": "Bm7kH3U4D2ygJg0RuDto",
+   "pregunta": "Will the world's Total Fertility Rate be reported to have fallen below replacement level before 2027?",
+   "lado": "SÍ",
+   "precio": 0.09040233022437127,
+   "monto": 27,
+   "p_mercado": 0.08406960358604293,
+   "p_bot": 0.17124739787068655
   }
  ],
  "cerradas": [
@@ -211,6 +219,18 @@
    "valor": 35.49913533852805,
    "resultado": 0.0,
    "ganancia": 23.02
+  },
+  {
+   "id": "PqnlPn2UhN",
+   "pregunta": "AI beats Minecraft (RSG) in under 10 minutes before 2027?",
+   "lado": "SÍ",
+   "precio": 0.13610117497869492,
+   "monto": 21,
+   "p_mercado": 0.12999999999999995,
+   "p_bot": 0.2228382737771914,
+   "valor": 152.75400820936656,
+   "resultado": 1.0,
+   "ganancia": 133.3
   }
  ],
  "inicial": 550
