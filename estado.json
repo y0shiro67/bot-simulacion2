@@ -1,5 +1,5 @@
 {
- "efectivo": 999.0807535388625,
+ "efectivo": 968.9307535388625,
  "abiertas": [
   {
    "id": "i95HLfK9N6hu5H7orfNj",
@@ -90,6 +90,15 @@
    "p_mercado": 0.4000000000000002,
    "p_bot": 0.5172744866733259,
    "valor": 39.391464684194474
+  },
+  {
+   "id": "IAZICz9C8u",
+   "pregunta": "Mojtaba Jamenei confirmed dead before January 5?",
+   "lado": "NO",
+   "precio": 0.4600000000000001,
+   "monto": 30.15,
+   "p_mercado": 0.5499999999999999,
+   "p_bot": 0.48912483950204083
   }
  ],
  "cerradas": [

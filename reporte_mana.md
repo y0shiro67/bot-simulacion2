@@ -1,6 +1,6 @@
 # Reporte del bot (tu mana en Manifold)
 
-Actualizado: 02/01/2027 08:04 (hora de Lima)
+Actualizado: 02/01/2027 13:59 (hora de Lima)
 
 - Capital: **1275.82** (empezó con 550)
 - Cerradas: 12, ganadas: 6
@@ -17,6 +17,7 @@ Actualizado: 02/01/2027 08:04 (hora de Lima)
 - SÍ · puso 4.57, vale 3.22 · Will the US pass a federal AI law before Dec 31, 2026?
 - NO · puso 17.00, vale 14.80 · At the beginning of 2027, will Americans like Sam Altman more than they like Mark Zuckerberg?
 - SÍ · puso 34.20, vale 34.33 · Is Eliezer Yudkowsky the author of The Waves Arisen?
+- NO · puso 30.00, vale 30.00 · Mojtaba Jamenei confirmed dead before January 5?
 
 ## Últimas cerradas
 - -27.00 · SÍ · Will the world's Total Fertility Rate be reported to have fallen below replacement level before 2027?

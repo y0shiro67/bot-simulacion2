@@ -1,6 +1,6 @@
 # Reporte del bot (plata ficticia)
 
-Actualizado: 02/01/2027 08:04 (hora de Lima)
+Actualizado: 02/01/2027 13:59 (hora de Lima)
 
 - Capital: **1280.20** (empezó con 1000)
 - Cerradas: 10, ganadas: 3
@@ -17,6 +17,7 @@ Actualizado: 02/01/2027 08:04 (hora de Lima)
 - SÍ · puso 26.07, vale 18.32 · Will the US pass a federal AI law before Dec 31, 2026?
 - NO · puso 17.78, vale 15.02 · At the beginning of 2027, will Americans like Sam Altman more than they like Mark Zuckerberg?
 - SÍ · puso 39.24, vale 39.39 · Is Eliezer Yudkowsky the author of The Waves Arisen?
+- NO · puso 30.15, vale 30.15 · Mojtaba Jamenei confirmed dead before January 5?
 
 ## Últimas cerradas
 - -27.86 · SÍ · Will the world's Total Fertility Rate be reported to have fallen below replacement level before 2027?
